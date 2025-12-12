@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IPL Fan Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">IPL FAN PAGE</h1>
+
+      <nav class="nav">
+        <a href="#players">Players</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#stats">Stats</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to the IPL Fan Page</h2>
+    <p>Latest news, players, stats, and more — all in one place.</p>
+  </section>
+
+  <section id="players" class="section">
+    <h2>Players</h2>
+
+    <div class="players">
+      <div class="player-card">
+        <img src="assets/istockphoto-1501791585-612x612.jpg" alt="Player 1">
+        <h3>Player 1</h3>
+        <p>Batsman</p>
+      </div>
+
+      <div class="player-card">
+        <img src="assets/gettyimages-79717949-2048x2048.jpg" alt="Player 2">
+        <h3>Player 2</h3>
+        <p>Bowler</p>
+      </div>
+
+      <div class="player-card">
+        <img src="assets/download.png" alt="Player 3">
+        <h3>Player 3</h3>
+        <p>All Rounder</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="section">
+    <h2>Match Schedule</h2>
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Opponent</th>
+        <th>Venue</th>
+      </tr>
+      <tr>
+        <td>10 May</td>
+        <td>Team A</td>
+        <td>Mumbai</td>
+      </tr>
+      <tr>
+        <td>15 May</td>
+        <td>Team B</td>
+        <td>Delhi</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="stats" class="section">
+    <h2>Team Stats</h2>
+    <div class="stats">
+      <div class="stat-box">Matches Played: 10</div>
+      <div class="stat-box">Wins: 7</div>
+      <div class="stat-box">Top Scorer: Player 1</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Join Fan Club</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email" required>
+      <button type="submit">Join Now</button>
+    </form>
+
+    <p id="formMessage"></p>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
